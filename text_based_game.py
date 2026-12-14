@@ -1,5 +1,5 @@
 """The Lost Treasure of Shadow Castle: a command-line text adventure."""
-# Name: [Replace with your full name]
+# Name: [Laurence Starks]
 
 
 def show_instructions():
